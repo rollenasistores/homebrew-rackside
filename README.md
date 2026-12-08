@@ -1,20 +1,21 @@
-# Rollenasistores Rackside
+# Rackside for Homebrew
 
-## How do I install packages?
+[Rackside](https://rackside.cloud) is a Mac app for managing Linux servers over SSH.
 
-`brew install rollenasistores/rackside/<package>`
-
-You can also run `brew tap rollenasistores/rackside` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "rollenasistores/rackside"
-brew "<formula>"
-cask "<cask>"
+```sh
+brew install --cask rollenasistores/rackside/rackside
 ```
 
-## Documentation
+Homebrew asks you to trust this tap the first time, because it is not one of its own.
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+Rackside is not notarized by Apple yet. Installing it this way clears the quarantine flag, so it opens the first time without a visit to System Settings.
+
+After that the app keeps itself up to date. `brew upgrade --cask --greedy rackside` also works.
+
+To remove it, with `--zap` to delete its settings and saved servers as well:
+
+```sh
+brew uninstall --cask rackside
+```
+
+The source is at [rollenasistores/rackside](https://github.com/rollenasistores/rackside).
