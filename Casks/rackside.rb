@@ -1,6 +1,6 @@
 cask "rackside" do
-  version "0.2.0"
-  sha256 "a6cd819a92575524b8c0dbe2aaa1bbca7c976619ab47759b5a8dbdf840b05b29"
+  version "0.2.1"
+  sha256 "4ff9c612db0d8061c00912919694a8089a4450ed5226cefe78a6e8cd3bd14396"
 
   url "https://github.com/rollenasistores/rackside/releases/download/v#{version}/Rackside.dmg"
   name "Rackside"
